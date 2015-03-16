@@ -1,0 +1,22 @@
+Nombre del grupo:
+
+  CCG
+
+Logo del grupo:
+
+
+
+Integrantes:
+
+  Céspedes Brian Gonzalo - brian_cespedes94@hotmail.com
+  Cucchetti Luca Federico - luca.cucchetti@outlook.com
+  Gardey Juan Cruz - juancruzgardey@hotmail.com
+
+Descpripción del proyecto:
+
+  El proyecto consiste en la implementación de Bestnid, un sistema de remate en el cuál cada postor, en lugar de ofrecer dinero, expresa su razón por la cuál quiere el producto y el ganador es determinado por el subastador.
+  
+ Ó
+
+  El proyecto consiste en la implementación de Bestnid, un sistema de remate en el cuál cada postor submite una oferta y su razón por la cuál quiere el producto, luego el ganador es elegido por el subastador.
+
