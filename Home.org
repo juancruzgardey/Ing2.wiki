@@ -1,8 +1,8 @@
-* Nombre del grupo:
+* Nombre de la empresa:
 
-  CCG
 
-* Logo del grupo:
+
+* Logo de la empresa:
 
 
 
@@ -16,9 +16,6 @@
 
 * Descripción del proyecto:
 
-  El proyecto consiste en la implementación de Bestnid, un sistema de remate en el cuál cada postor, en lugar de ofrecer dinero, expresa su razón por la cuál quiere el producto y el ganador es determinado por el subastador.
-  
- Ó
 
   El proyecto consiste en la implementación de Bestnid, un sistema de remate en el cuál cada postor submite una oferta y su razón por la cuál quiere el producto, luego el ganador es elegido por el subastador.
 
