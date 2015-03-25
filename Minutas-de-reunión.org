@@ -1,3 +1,6 @@
 * Lunes 16 de Marzo
 - Reunión presencial en la que se elaboraron las preguntas de la primer entrevista.
 - Primer entrevista con el cliente.
+* Miércoles 25 de Marzo
+- Reunión virtual para preparar las preguntas de la segunda entrevista.
+- Se comenzó a redactar la versión 0.1 del SRS
