@@ -4,3 +4,5 @@
 * Miércoles 25 de Marzo
 - Reunión virtual para preparar las preguntas de la segunda entrevista.
 - Se comenzó a redactar la versión 0.1 del SRS
+* Jueves 26 de Marzo
+- Segunda entrevista con el cliente.
