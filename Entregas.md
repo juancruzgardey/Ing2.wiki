@@ -1,3 +1,4 @@
 -Se realizó la primer entrega el 8 de abril
 * [Entrevista 001](https://github.com/juancruzgardey/Ing2/blob/master/Entrega%201/Entrevista001.pdf)
 * [Entrevista 002](https://github.com/juancruzgardey/Ing2/blob/master/Entrega%201/Entrevista002.pdf)
+* [SRS](https://github.com/juancruzgardey/Ing2/blob/master/Entrega%201/Std%20%28830%29%20v0.1.pdf)
