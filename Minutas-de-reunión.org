@@ -15,3 +15,6 @@
 * Miércoles 8 de Abril
 - Reunión presencial en la que se corrigieron detalles de los documentos de la primer entrega.
 - Se subió al repositorio la primer entrega del proyecto
+* Miércoles 15 de Abril reunión presencial
+- Se comenzó a redactar la pila de producto
+- Se realizó la primer versión del diagrama entidad-relación
