@@ -18,3 +18,5 @@
 * Miércoles 15 de Abril reunión presencial
 - Se comenzó a redactar la pila de producto
 - Se realizó la primer versión del diagrama entidad-relación
+* Miércoles 22 de Abril
+- Reunión presencial en la que se finalizó la pila de producto y se corrigieron detalles del DER.
