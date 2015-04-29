@@ -20,3 +20,5 @@
 - Se realizó la primer versión del diagrama entidad-relación
 * Miércoles 22 de Abril
 - Reunión presencial en la que se finalizó la pila de producto y se corrigieron detalles del DER.
+* Martes 28 de Abril
+- Reunión presencial en la que se comenzó a redactar el documento de plan de gestión del proyecto
