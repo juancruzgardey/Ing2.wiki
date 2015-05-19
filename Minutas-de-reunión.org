@@ -24,3 +24,6 @@
 - Reunión presencial en la que se comenzó a redactar el documento de plan de gestión del proyecto
 * Miércoles 6 de Mayo
 - Reunión presencial en la que se terminó la versión 0.1 de plan de gestión del proyecto.
+* Martes 10 de Mayo reunión presencial
+- Se realizó el docuemento de Diseño de Interfaz.
+- Se identificaron los posibles riesgos que pueden ocurrir en el proyecto.
