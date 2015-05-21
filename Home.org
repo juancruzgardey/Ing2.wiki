@@ -19,5 +19,5 @@
   El proyecto consiste en la implementación de Bestnid, un sistema de remate en el cuál cada postor submite una oferta y su razón por la cuál quiere el producto, luego el ganador es elegido por el subastador.
 
 * Roles:
-- Scrum master: Brian Gonzalo Céspedes 
-- Scrum team: Luca Federico Cucchetti, Juan Cruz Gardey
+- Scrum master:  Luca Federico Cucchetti
+- Scrum team: Brian Gonzalo Céspedes, Juan Cruz Gardey
