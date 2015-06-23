@@ -9,3 +9,7 @@
 
 -Tercer entrega realizada el 6 de Mayo
 * [PGP](https://github.com/juancruzgardey/Ing2/blob/master/Entrega%203/PGP-2015.pdf)
+
+-Cuarta entrega realizada el 20 de Mayo
+* [Diseño de interface] (https://github.com/juancruzgardey/Ing2/blob/master/Entrega%204/Dise%C3%B1o%20de%20Interfaces.pdf)
+* [Tratamiento de riesgos] (https://github.com/juancruzgardey/Ing2/blob/master/Entrega%204/Anexo%20de%20Administraci%C3%B3n%20del%20Tratamiento%20de%20Riesgos.pdf)
